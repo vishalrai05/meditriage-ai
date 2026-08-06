@@ -1,0 +1,26 @@
+
+> ai-health-triage@0.1.0 start
+> node src/index.js
+
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+API running on http://localhost:5000
+MongoDB connected: ac-bdvmwe8-shard-00-Restarting 'sRestarting 's◇ injected ◇ injected env (7) from .env // tip: ⌘ custom filepath { pa◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+API running on http://localhost:5000
+Restarting 'src/index.js'
+◇ injected env (7) fr◇ injected env (7) from .env // tip: ⌘ custom filep◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+API running on http://localhost:5000
+MongoDB connected: ac-bdvmwe8-sharMongoDB connected: ac-bdvmweRestarting 'src/index.js'
+◇ injected env (7) from .env // ◇ injected env (7) from .env // tip: ⌁◇ injected env (0) from .env // ti◇ injected env (0) from .env // tip: �API running on http://localhost:5API MongoDB connected: ac-bdvmwe8-shard-00-02.t6dldfh.mongodb.net
+Restarting 'src/index.js'
+◇ injected env (7) from .env //◇ injected env (7) from .env // tip: ◈ ◇ injected env (0) from .env // tip◇ injected env (0) from .env // tip: ⌘ API running on http://localhost:5000
+MongoDB connected: ac-bdvmwe8-shard-00-02.t6dlMongoDB connected: ac-bdvmwe8-shard-00-01.t6dldfh.mongodb.net
+vestauth.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+API running on http://localhost:5000
+MongoDB connected: ac-bdvmwe8-shard-00-01.t6dldfh.mongodb.net
+Restarting 'src/index.js'
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+API running on http://localhost:5000
+MongoDB connected: ac-bdvmwe8-shard-00-01.t6dldfh.mongodb.net

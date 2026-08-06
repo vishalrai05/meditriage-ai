@@ -82,5 +82,8 @@ async function startServer() {
     console.warn("API is running, but database-backed routes will fail until MongoDB is available.");
   }
 }
+app.get("/api/test", (req, res) => {
+  res.json({ message: "API working" });
+});
 
 startServer();

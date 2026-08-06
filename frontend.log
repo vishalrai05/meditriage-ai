@@ -1,0 +1,20 @@
+
+> ai-health-triage@0.1.0 dev:web
+> next dev
+
+   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.35:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 3.9s
+ ○ Compiling /register ...
+ ✓ Compiled /register in 3.3s (1596 modules)
+ GET /register 200 in 4307ms
+   Reload env: .env
+ ✓ Compiled in 3.4s (687 modules)
+   Reload env: .env
+ ✓ Compiled in 494ms (687 modules)
+ ✓ Compiled in 139ms (673 modules)
+ ✓ Compiled in 493ms (687 modules)
